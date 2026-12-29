@@ -21,7 +21,9 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         let window = UIWindow(windowScene: windowScene)
         self.window = window
         
-        window.rootViewController = ViewController()
+        let nav = UINavigationController()
+        nav.setViewControllers([ViewController()], animated: true)
+        window.rootViewController = nav
         window.makeKeyAndVisible()
         
     }
