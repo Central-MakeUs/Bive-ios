@@ -1,0 +1,693 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		041A4C4F30E3AE9D006C0616 /* RxCocoa in Frameworks */ = {isa = PBXBuildFile; productRef = 041A4C4E30E3AE9D006C0616 /* RxCocoa */; };
+		041A4C5130E3AE9D006C0616 /* RxRelay in Frameworks */ = {isa = PBXBuildFile; productRef = 041A4C5030E3AE9D006C0616 /* RxRelay */; };
+		041A4C5330E3AE9D006C0616 /* RxSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 041A4C5230E3AE9D006C0616 /* RxSwift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		041A4BCF30E3AA37006C0616 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 041A4BB030E3AA36006C0616 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 041A4BB730E3AA36006C0616;
+			remoteInfo = Bive;
+		};
+		041A4BD930E3AA37006C0616 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 041A4BB030E3AA36006C0616 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 041A4BB730E3AA36006C0616;
+			remoteInfo = Bive;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		041A4BB830E3AA36006C0616 /* Bive.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Bive.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		041A4BCE30E3AA37006C0616 /* BiveTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BiveTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		041A4BD830E3AA37006C0616 /* BiveUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BiveUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		041A4BE030E3AA37006C0616 /* Exceptions for "Bive" folder in "Bive" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 041A4BB730E3AA36006C0616 /* Bive */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		041A4BBA30E3AA36006C0616 /* Bive */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				041A4BE030E3AA37006C0616 /* Exceptions for "Bive" folder in "Bive" target */,
+			);
+			path = Bive;
+			sourceTree = "<group>";
+		};
+		041A4BD130E3AA37006C0616 /* BiveTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BiveTests;
+			sourceTree = "<group>";
+		};
+		041A4BDB30E3AA37006C0616 /* BiveUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BiveUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		041A4BB530E3AA36006C0616 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				041A4C5330E3AE9D006C0616 /* RxSwift in Frameworks */,
+				041A4C5130E3AE9D006C0616 /* RxRelay in Frameworks */,
+				041A4C4F30E3AE9D006C0616 /* RxCocoa in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		041A4BCB30E3AA37006C0616 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		041A4BD530E3AA37006C0616 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		041A4BAF30E3AA36006C0616 = {
+			isa = PBXGroup;
+			children = (
+				041A4BBA30E3AA36006C0616 /* Bive */,
+				041A4BD130E3AA37006C0616 /* BiveTests */,
+				041A4BDB30E3AA37006C0616 /* BiveUITests */,
+				041A4BB930E3AA36006C0616 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		041A4BB930E3AA36006C0616 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				041A4BB830E3AA36006C0616 /* Bive.app */,
+				041A4BCE30E3AA37006C0616 /* BiveTests.xctest */,
+				041A4BD830E3AA37006C0616 /* BiveUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		041A4BB730E3AA36006C0616 /* Bive */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 041A4BE130E3AA37006C0616 /* Build configuration list for PBXNativeTarget "Bive" */;
+			buildPhases = (
+				041A4BB430E3AA36006C0616 /* Sources */,
+				041A4BB530E3AA36006C0616 /* Frameworks */,
+				041A4BB630E3AA36006C0616 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				041A4BBA30E3AA36006C0616 /* Bive */,
+			);
+			name = Bive;
+			packageProductDependencies = (
+				041A4C4E30E3AE9D006C0616 /* RxCocoa */,
+				041A4C5030E3AE9D006C0616 /* RxRelay */,
+				041A4C5230E3AE9D006C0616 /* RxSwift */,
+			);
+			productName = Bive;
+			productReference = 041A4BB830E3AA36006C0616 /* Bive.app */;
+			productType = "com.apple.product-type.application";
+		};
+		041A4BCD30E3AA37006C0616 /* BiveTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 041A4BE630E3AA37006C0616 /* Build configuration list for PBXNativeTarget "BiveTests" */;
+			buildPhases = (
+				041A4BCA30E3AA37006C0616 /* Sources */,
+				041A4BCB30E3AA37006C0616 /* Frameworks */,
+				041A4BCC30E3AA37006C0616 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				041A4BD030E3AA37006C0616 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				041A4BD130E3AA37006C0616 /* BiveTests */,
+			);
+			name = BiveTests;
+			packageProductDependencies = (
+			);
+			productName = BiveTests;
+			productReference = 041A4BCE30E3AA37006C0616 /* BiveTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		041A4BD730E3AA37006C0616 /* BiveUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 041A4BE930E3AA37006C0616 /* Build configuration list for PBXNativeTarget "BiveUITests" */;
+			buildPhases = (
+				041A4BD430E3AA37006C0616 /* Sources */,
+				041A4BD530E3AA37006C0616 /* Frameworks */,
+				041A4BD630E3AA37006C0616 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				041A4BDA30E3AA37006C0616 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				041A4BDB30E3AA37006C0616 /* BiveUITests */,
+			);
+			name = BiveUITests;
+			packageProductDependencies = (
+			);
+			productName = BiveUITests;
+			productReference = 041A4BD830E3AA37006C0616 /* BiveUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		041A4BB030E3AA36006C0616 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					041A4BB730E3AA36006C0616 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					041A4BCD30E3AA37006C0616 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 041A4BB730E3AA36006C0616;
+					};
+					041A4BD730E3AA37006C0616 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 041A4BB730E3AA36006C0616;
+					};
+				};
+			};
+			buildConfigurationList = 041A4BB330E3AA36006C0616 /* Build configuration list for PBXProject "Bive" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 041A4BAF30E3AA36006C0616;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				041A4C4C30E3AE67006C0616 /* XCRemoteSwiftPackageReference "SnapKit" */,
+				041A4C4D30E3AE9D006C0616 /* XCRemoteSwiftPackageReference "RxSwift" */,
+				041A4C5430E3AEB8006C0616 /* XCRemoteSwiftPackageReference "Alamofire" */,
+				041A4C5530E3AEC8006C0616 /* XCRemoteSwiftPackageReference "SwiftyBeaver" */,
+				041A4C5630E3AED9006C0616 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				041A4C5730E3AEF1006C0616 /* XCRemoteSwiftPackageReference "LicenseList" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 041A4BB930E3AA36006C0616 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				041A4BB730E3AA36006C0616 /* Bive */,
+				041A4BCD30E3AA37006C0616 /* BiveTests */,
+				041A4BD730E3AA37006C0616 /* BiveUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		041A4BB630E3AA36006C0616 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		041A4BCC30E3AA37006C0616 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		041A4BD630E3AA37006C0616 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		041A4BB430E3AA36006C0616 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		041A4BCA30E3AA37006C0616 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		041A4BD430E3AA37006C0616 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		041A4BD030E3AA37006C0616 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 041A4BB730E3AA36006C0616 /* Bive */;
+			targetProxy = 041A4BCF30E3AA37006C0616 /* PBXContainerItemProxy */;
+		};
+		041A4BDA30E3AA37006C0616 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 041A4BB730E3AA36006C0616 /* Bive */;
+			targetProxy = 041A4BD930E3AA37006C0616 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		041A4BE230E3AA37006C0616 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YRPYBFPPCT;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Bive/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Bive;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		041A4BE330E3AA37006C0616 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YRPYBFPPCT;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Bive/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Bive;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		041A4BE430E3AA37006C0616 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = YRPYBFPPCT;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		041A4BE530E3AA37006C0616 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = YRPYBFPPCT;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		041A4BE730E3AA37006C0616 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YRPYBFPPCT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dateu.BiveTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bive.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Bive";
+			};
+			name = Debug;
+		};
+		041A4BE830E3AA37006C0616 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YRPYBFPPCT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dateu.BiveTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bive.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Bive";
+			};
+			name = Release;
+		};
+		041A4BEA30E3AA37006C0616 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YRPYBFPPCT;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dateu.BiveUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Bive;
+			};
+			name = Debug;
+		};
+		041A4BEB30E3AA37006C0616 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YRPYBFPPCT;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dateu.BiveUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Bive;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		041A4BB330E3AA36006C0616 /* Build configuration list for PBXProject "Bive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				041A4BE430E3AA37006C0616 /* Debug */,
+				041A4BE530E3AA37006C0616 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		041A4BE130E3AA37006C0616 /* Build configuration list for PBXNativeTarget "Bive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				041A4BE230E3AA37006C0616 /* Debug */,
+				041A4BE330E3AA37006C0616 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		041A4BE630E3AA37006C0616 /* Build configuration list for PBXNativeTarget "BiveTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				041A4BE730E3AA37006C0616 /* Debug */,
+				041A4BE830E3AA37006C0616 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		041A4BE930E3AA37006C0616 /* Build configuration list for PBXNativeTarget "BiveUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				041A4BEA30E3AA37006C0616 /* Debug */,
+				041A4BEB30E3AA37006C0616 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		041A4C4C30E3AE67006C0616 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.0.0;
+			};
+		};
+		041A4C4D30E3AE9D006C0616 /* XCRemoteSwiftPackageReference "RxSwift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ReactiveX/RxSwift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.10.2;
+			};
+		};
+		041A4C5430E3AEB8006C0616 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.12.2;
+			};
+		};
+		041A4C5530E3AEC8006C0616 /* XCRemoteSwiftPackageReference "SwiftyBeaver" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SwiftyBeaver/SwiftyBeaver.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.1.1;
+			};
+		};
+		041A4C5630E3AED9006C0616 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.17.2;
+			};
+		};
+		041A4C5730E3AEF1006C0616 /* XCRemoteSwiftPackageReference "LicenseList" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/cybozu/LicenseList.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		041A4C4E30E3AE9D006C0616 /* RxCocoa */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 041A4C4D30E3AE9D006C0616 /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxCocoa;
+		};
+		041A4C5030E3AE9D006C0616 /* RxRelay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 041A4C4D30E3AE9D006C0616 /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxRelay;
+		};
+		041A4C5230E3AE9D006C0616 /* RxSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 041A4C4D30E3AE9D006C0616 /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 041A4BB030E3AA36006C0616 /* Project object */;
+}
