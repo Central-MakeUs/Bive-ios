@@ -9,5 +9,8 @@ import UIKit
 
 final class SplashViewController: UIViewController {
     
-    
+    override func viewDidLoad() {
+        
+        view.backgroundColor = .green
+    }
 }

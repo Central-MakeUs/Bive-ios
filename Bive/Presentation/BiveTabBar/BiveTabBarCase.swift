@@ -21,8 +21,10 @@ extension BiveTabBarCase {
         switch self {
         case .home:
             return "홈"
+            
         case .likes:
             return "좋아요"
+            
         case .profile:
             return "프로필"
         }

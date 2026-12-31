@@ -8,31 +8,28 @@
 import UIKit
 import SnapKit
 
-class LoginView: UIView {
-    
-    private let socialBtn = UIButton()
-    
-    override init(frame: CGRect) {
-        super.init(frame: frame)
-        
-        setHierachy()
-        setLayout()
-        setUI()
+final class LoginView: BaseView {
+    let kakaoLoginButton = SocialButtonView(title: "카카오 로그인")
+
+    override func setHierachy() {
+        addSubview(kakaoLoginButton)
     }
     
-    required init?(coder: NSCoder) {
-        fatalError("init(coder:) has not been implemented")
+    override func setLayout() {
+        kakaoLoginButton.snp.makeConstraints {
+            $0.horizontalEdges.equalToSuperview().inset(20)
+            $0.bottom.equalTo(safeAreaLayoutGuide).inset(40)
+        }
     }
     
-    private func setHierachy() {
-        
+    override func setUI() {
+        backgroundColor = .systemBackground
+        kakaoLoginButton.configuration?.baseBackgroundColor = UIColor(red: 1, green: 229 / 255, blue: 0, alpha: 1)
+        kakaoLoginButton.configuration?.baseForegroundColor = .black
     }
-    
-    private func setLayout() {
-        
-    }
-    
-    private func setUI() {
-        
+
+    func setLoading(_ isLoading: Bool) {
+        kakaoLoginButton.isEnabled = !isLoading
+        kakaoLoginButton.configuration?.showsActivityIndicator = isLoading
     }
 }

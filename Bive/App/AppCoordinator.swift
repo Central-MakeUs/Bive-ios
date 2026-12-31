@@ -31,17 +31,19 @@ final class AppCoordinator: Coordinator {
         guard let window else { return }
         didStart = true
         
+        let service = "\(Bundle.main.bundleIdentifier ?? "Bive").auth"
+        let repository = AuthRepositoryImpl(
+            networkManager: NetworkManager(),
+            tokenStore: KeychainTokenStore(service: service)
+        )
+        let login = LoginViewController(loginService: KakaoLoginService(), authRepository: repository) { [weak self] in
+            self?.showMainTabFlow()
+        }
+
         navigationController?.setNavigationBarHidden(true, animated: false)
-        navigationController?.setViewControllers([TestViewController()], animated: true)
-        window.rootViewController = TestViewController()
-        
-        showMainTabFlow()
-        
+        navigationController?.setViewControllers([login], animated: false)
+        window.rootViewController = navigationController
         window.makeKeyAndVisible()
-        
-        // BASE-URL
-        // dev, prod
-        
     }
 }
 
@@ -51,22 +53,9 @@ final class AppCoordinator: Coordinator {
 extension AppCoordinator {
     
     private func showMainTabFlow() {
-        let BiveTabBarCoordinator = BiveTabBarCoordinator()
-    }
-}
-
-import SnapKit
-
-final class TestViewController: UIViewController {
-    
-    let view2 = SocialButtonView()
-    
-    override func viewDidLoad() {
-        view.addSubview(view2)
-        view.backgroundColor = .blue
-        
-        view2.snp.makeConstraints { make in
-            make.center.equalToSuperview()
-        }
+        guard let navigationController else { return }
+        let coordinator = BiveTabBarCoordinator(navigationController: navigationController)
+        childCoordinators.append(coordinator)
+        coordinator.start()
     }
 }

@@ -11,11 +11,13 @@ final class BiveTabBarCoordinator: Coordinator {
     
     var childCoordinators: [Coordinator] = []
     
-    var navigationController: UINavigationController?
-    
-    func start() {
-        
+    let navigationController: UINavigationController?
+
+    init(navigationController: UINavigationController) {
+        self.navigationController = navigationController
     }
-    
-    
+
+    func start() {
+        navigationController?.setViewControllers([BiveTabBarController()], animated: false)
+    }
 }

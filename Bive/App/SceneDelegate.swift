@@ -22,13 +22,9 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         let window = UIWindow(windowScene: windowScene)
         self.window = window
         
-//        let appCoordinator = AppCoordinator(window: window)
-//        self.appCoordinator = appCoordinator
-
-        let nav = UINavigationController()
-        nav.setViewControllers([TestViewController()], animated: true)
-        window.rootViewController = nav
-        window.makeKeyAndVisible()
+        let appCoordinator = AppCoordinator(window: window)
+        self.appCoordinator = appCoordinator
+        appCoordinator.start()
     }
     
     // MARK: 외부 앱이나 URL을 통해 실행 중인 우리 앱으로 들어올 때 iOS가 자동으로 호출하는 메서드라고 함

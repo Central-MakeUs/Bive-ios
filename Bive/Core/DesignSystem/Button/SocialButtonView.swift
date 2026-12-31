@@ -6,29 +6,19 @@
 //
 
 import UIKit
-import SnapKit
 
-final class SocialButtonView: BaseView {
-    
-    // 그냥 임시입니다
-    private let titleText = UILabel()
-    
-    override func setHierachy() {
-        addSubview(titleText)
+final class SocialButtonView: UIButton {
+    init(title: String) {
+        super.init(frame: .zero)
+        var configuration = UIButton.Configuration.filled()
+        configuration.title = title
+        configuration.cornerStyle = .fixed
+        configuration.background.cornerRadius = 16
+        configuration.contentInsets = .init(top: 14, leading: 16, bottom: 14, trailing: 16)
+        self.configuration = configuration
     }
-    
-    override func setLayout() {
-        titleText.snp.makeConstraints {
-            $0.horizontalEdges.equalToSuperview().inset(16)
-            $0.verticalEdges.greaterThanOrEqualToSuperview().inset(12)
-        }
-    }
-    
-    override func setUI() {
-        self.layer.cornerRadius = 16
-        titleText.text = "ASD"
-        titleText.textColor = .red
-        self.backgroundColor = .green
-        self.layer.masksToBounds = true
+
+    required init?(coder: NSCoder) {
+        fatalError("init(coder:) has not been implemented")
     }
 }
