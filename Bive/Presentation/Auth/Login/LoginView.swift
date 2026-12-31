@@ -6,8 +6,11 @@
 //
 
 import UIKit
+import SnapKit
 
 class LoginView: UIView {
+    
+    private let socialBtn = UIButton()
     
     override init(frame: CGRect) {
         super.init(frame: frame)
