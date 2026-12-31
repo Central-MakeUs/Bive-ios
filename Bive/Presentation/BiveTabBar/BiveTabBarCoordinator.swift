@@ -5,4 +5,17 @@
 //  Created by mac on 12/29/26.
 //
 
-import Foundation
+import UIKit
+
+final class BiveTabBarCoordinator: Coordinator {
+    
+    var childCoordinators: [Coordinator] = []
+    
+    var navigationController: UINavigationController?
+    
+    func start() {
+        
+    }
+    
+    
+}

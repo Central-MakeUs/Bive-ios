@@ -20,3 +20,16 @@ final class BiveTabBarController: UITabBarController {
 }
 
 
+fileprivate extension BiveTabBarCase {
+    
+    var symbolName: UIImage {
+        switch self {
+        case .home:
+            return UIImage()
+        case .likes:
+            return UIImage()
+        case .profile:
+            return UIImage()
+        }
+    }
+}
