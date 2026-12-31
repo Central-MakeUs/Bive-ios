@@ -1,2 +1,9 @@
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+DerivedData/
+
 # Local app configuration
 /Bive/App/Config/
