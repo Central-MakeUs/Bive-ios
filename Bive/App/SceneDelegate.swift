@@ -10,6 +10,7 @@ import UIKit
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     var window: UIWindow?
+    private var appCoordinator: AppCoordinator?
 
 
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
@@ -21,11 +22,13 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         let window = UIWindow(windowScene: windowScene)
         self.window = window
         
+//        let appCoordinator = AppCoordinator(window: window)
+//        self.appCoordinator = appCoordinator
+
         let nav = UINavigationController()
-        nav.setViewControllers([ViewController()], animated: true)
+        nav.setViewControllers([TestViewController()], animated: true)
         window.rootViewController = nav
         window.makeKeyAndVisible()
-        
     }
 
     func sceneDidDisconnect(_ scene: UIScene) {
