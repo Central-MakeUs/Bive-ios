@@ -1,5 +1,5 @@
 {
-  "originHash" : "3ad75d740319c55428bf5692ba0232f9f134dfca5b79a4ba8b718ff22e05e488",
+  "originHash" : "124fe5bcf20d00991f06ce4c1232e8f006f36281271ffc3eea90b95978e877ef",
   "pins" : [
     {
       "identity" : "alamofire",
@@ -8,6 +8,15 @@
       "state" : {
         "revision" : "bda9ed57d72988a3a2ada33d824583541f86eac6",
         "version" : "5.12.2"
+      }
+    },
+    {
+      "identity" : "kakao-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/kakao/kakao-ios-sdk",
+      "state" : {
+        "revision" : "7a3aecd54167b56dddd29a52f581634db897b8e7",
+        "version" : "2.30.0"
       }
     },
     {

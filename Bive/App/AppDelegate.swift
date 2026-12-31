@@ -6,14 +6,16 @@
 //
 
 import UIKit
+import KakaoSDKCommon
 
 @main
 class AppDelegate: UIResponder, UIApplicationDelegate {
 
-
-
-    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
-        // Override point for customization after application launch.
+    func application(
+        _ application: UIApplication,
+        didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
+    ) -> Bool {
+        configureKakaoSDK()
         return true
     }
 
@@ -30,7 +32,21 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         // If any sessions were discarded while the application was not running, this will be called shortly after application:didFinishLaunchingWithOptions.
         // Use this method to release any resources that were specific to the discarded scenes, as they will not return.
     }
-
-
 }
 
+
+// MARK: - Configure Logic
+
+private extension AppDelegate {
+
+    func configureKakaoSDK() {
+        guard let appKey = Bundle.main.object(
+            forInfoDictionaryKey: "KAKAO_NATIVE_APP_KEY"
+        ) as? String, !appKey.isEmpty else {
+            assertionFailure("카카오 네이티브 앱 키가 없습니다.")
+            return
+        }
+
+        KakaoSDK.initSDK(appKey: appKey)
+    }
+}

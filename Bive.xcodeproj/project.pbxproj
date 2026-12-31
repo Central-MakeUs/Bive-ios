@@ -11,6 +11,9 @@
 		041A4C5130E3AE9D006C0616 /* RxRelay in Frameworks */ = {isa = PBXBuildFile; productRef = 041A4C5030E3AE9D006C0616 /* RxRelay */; };
 		041A4C5330E3AE9D006C0616 /* RxSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 041A4C5230E3AE9D006C0616 /* RxSwift */; };
 		041A4D2C30E3D4B1006C0616 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 041A4D2B30E3D4B1006C0616 /* SnapKit */; };
+		39AF45D330E6848A0013AFA2 /* KakaoSDKCommon in Frameworks */ = {isa = PBXBuildFile; productRef = 39AF45D230E6848A0013AFA2 /* KakaoSDKCommon */; };
+		39AF45D530E6848A0013AFA2 /* KakaoSDKAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 39AF45D430E6848A0013AFA2 /* KakaoSDKAuth */; };
+		39AF45D730E6848A0013AFA2 /* KakaoSDKUser in Frameworks */ = {isa = PBXBuildFile; productRef = 39AF45D630E6848A0013AFA2 /* KakaoSDKUser */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -74,6 +77,9 @@
 			files = (
 				041A4C5330E3AE9D006C0616 /* RxSwift in Frameworks */,
 				041A4D2C30E3D4B1006C0616 /* SnapKit in Frameworks */,
+				39AF45D330E6848A0013AFA2 /* KakaoSDKCommon in Frameworks */,
+				39AF45D530E6848A0013AFA2 /* KakaoSDKAuth in Frameworks */,
+				39AF45D730E6848A0013AFA2 /* KakaoSDKUser in Frameworks */,
 				041A4C5130E3AE9D006C0616 /* RxRelay in Frameworks */,
 				041A4C4F30E3AE9D006C0616 /* RxCocoa in Frameworks */,
 			);
@@ -140,6 +146,9 @@
 				041A4C5030E3AE9D006C0616 /* RxRelay */,
 				041A4C5230E3AE9D006C0616 /* RxSwift */,
 				041A4D2B30E3D4B1006C0616 /* SnapKit */,
+				39AF45D230E6848A0013AFA2 /* KakaoSDKCommon */,
+				39AF45D430E6848A0013AFA2 /* KakaoSDKAuth */,
+				39AF45D630E6848A0013AFA2 /* KakaoSDKUser */,
 			);
 			productName = Bive;
 			productReference = 041A4BB830E3AA36006C0616 /* Bive.app */;
@@ -230,6 +239,7 @@
 				041A4C5630E3AED9006C0616 /* XCRemoteSwiftPackageReference "Kingfisher" */,
 				041A4C5730E3AEF1006C0616 /* XCRemoteSwiftPackageReference "LicenseList" */,
 				041A4D2A30E3D4B1006C0616 /* XCRemoteSwiftPackageReference "SnapKit" */,
+				39AF45D130E6848A0013AFA2 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 041A4BB930E3AA36006C0616 /* Products */;
@@ -674,6 +684,14 @@
 				minimumVersion = 6.0.0;
 			};
 		};
+		39AF45D130E6848A0013AFA2 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kakao/kakao-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.30.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -696,6 +714,21 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 041A4D2A30E3D4B1006C0616 /* XCRemoteSwiftPackageReference "SnapKit" */;
 			productName = SnapKit;
+		};
+		39AF45D230E6848A0013AFA2 /* KakaoSDKCommon */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 39AF45D130E6848A0013AFA2 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
+			productName = KakaoSDKCommon;
+		};
+		39AF45D430E6848A0013AFA2 /* KakaoSDKAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 39AF45D130E6848A0013AFA2 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
+			productName = KakaoSDKAuth;
+		};
+		39AF45D630E6848A0013AFA2 /* KakaoSDKUser */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 39AF45D130E6848A0013AFA2 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
+			productName = KakaoSDKUser;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

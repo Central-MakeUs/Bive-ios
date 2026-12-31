@@ -6,12 +6,12 @@
 //
 
 import UIKit
+import KakaoSDKAuth
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     var window: UIWindow?
     private var appCoordinator: AppCoordinator?
-
 
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
         // Use this method to optionally configure and attach the UIWindow `window` to the provided UIWindowScene `scene`.
@@ -29,6 +29,16 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         nav.setViewControllers([TestViewController()], animated: true)
         window.rootViewController = nav
         window.makeKeyAndVisible()
+    }
+    
+    // MARK: 외부 앱이나 URL을 통해 실행 중인 우리 앱으로 들어올 때 iOS가 자동으로 호출하는 메서드라고 함
+    // TODO: 학습하기
+    func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>) {
+        guard let context = URLContexts.first(where: { AuthApi.isKakaoTalkLoginUrl($0.url) }) else {
+            return
+        }
+
+        _ = AuthController.handleOpenUrl(url: context.url)
     }
 
     func sceneDidDisconnect(_ scene: UIScene) {
